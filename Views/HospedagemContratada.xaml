@@ -2,11 +2,60 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiAppProjetoHotel.Views.HospedagemContratada"
-             Title="HospedagemContratada">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+             NavigationPage.HasNavigationBar="false"
+             BackgroundColor="{StaticResource PretoGrafite}">
+
+    <VerticalStackLayout VerticalOptions="CenterAndExpand" Padding="20" Spacing="15">
+
+        <Label Text="Suíte Super Luxo" 
+               TextColor="{StaticResource Primary}" 
+               FontFamily="Kalam" 
+               FontSize="46"
+               HorizontalTextAlignment="Center"
+               Margin="0,0,0,10" />
+
+        <Frame BackgroundColor="#1E1E24" BorderColor="#2D2D35" Padding="15" CornerRadius="10" Margin="0,5">
+            <Grid ColumnDefinitions="*, *">
+                <HorizontalStackLayout Grid.Column="0" HorizontalOptions="Center" Spacing="5">
+                    <Label Text="Adultos:" TextColor="#B0B0B0" FontSize="16"/>
+                    <Label Text="2" TextColor="{StaticResource Primary}" FontAttributes="Bold" FontSize="16"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout Grid.Column="1" HorizontalOptions="Center" Spacing="5">
+                    <Label Text="Crianças:" TextColor="#B0B0B0" FontSize="16"/>
+                    <Label Text="1" TextColor="{StaticResource Primary}" FontAttributes="Bold" FontSize="16"/>
+                </HorizontalStackLayout>
+            </Grid>
+        </Frame>
+
+        <Frame BackgroundColor="#1E1E24" BorderColor="#2D2D35" Padding="15" CornerRadius="10" Margin="0,5">
+            <Grid ColumnDefinitions="*, *, *" RowDefinitions="Auto, Auto" RowSpacing="5">
+                <Label Grid.Row="0" Grid.Column="0" Text="Check-in" TextColor="#888888" HorizontalOptions="Center" FontSize="13"/>
+                <Label Grid.Row="0" Grid.Column="1" Text="Check-out" TextColor="#888888" HorizontalOptions="Center" FontSize="13"/>
+                <Label Grid.Row="0" Grid.Column="2" Text="Estadia" TextColor="#888888" HorizontalOptions="Center" FontSize="13"/>
+
+                <Label Grid.Row="1" Grid.Column="0" Text="27/05/2024" TextColor="#FFFFFF" HorizontalOptions="Center" FontAttributes="Bold" FontSize="14"/>
+                <Label Grid.Row="1" Grid.Column="1" Text="30/05/2024" TextColor="#FFFFFF" HorizontalOptions="Center" FontAttributes="Bold" FontSize="14"/>
+                <Label Grid.Row="1" Grid.Column="2" Text="3 dias" TextColor="{StaticResource Primary}" HorizontalOptions="Center" FontAttributes="Bold" FontSize="14"/>
+            </Grid>
+        </Frame>
+
+        <Frame BackgroundColor="#1E1E24" BorderColor="#2D2D35" Padding="15" CornerRadius="10" Margin="0,5">
+            <Grid ColumnDefinitions="*, Auto">
+                <Label Grid.Column="0" Text="Valor Total da Hospedagem" TextColor="#E0E0E0" VerticalOptions="Center" FontSize="15"/>
+                <Label Grid.Column="1" Text="R$ 750,00" TextColor="{StaticResource Primary}" FontAttributes="Bold" FontSize="22" VerticalOptions="Center"/>
+            </Grid>
+        </Frame>
+
+        <Button Text="Voltar ao Início" 
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="#121212"
+                FontAttributes="Bold"
+                CornerRadius="8"
+                WidthRequest="200"
+                HeightRequest="45"
+                Margin="0,15,0,0"
+                HorizontalOptions="Center"
+                Clicked="Button_Clicked" />
+
     </VerticalStackLayout>
 </ContentPage>

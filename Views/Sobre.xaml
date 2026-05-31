@@ -3,49 +3,56 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiAppProjetoHotel.Views.Sobre"
              Title="Sobre o Desenvolvedor"
-             BackgroundColor="{StaticResource Gray100}">
+             BackgroundColor="{StaticResource PretoGrafite}">
 
-    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25" VerticalOptions="CenterAndExpand">
 
-        <Border Stroke="{StaticResource Primary}" StrokeThickness="2" Padding="20" BackgroundColor="White">
-            <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
-                <Label Text="ℹ️" FontSize="40" HorizontalOptions="Center"/>
-                <Label Text="Informações do App" 
-                       FontSize="24" 
-                       FontAttributes="Bold" 
-                       TextColor="{StaticResource Primary}" 
-                       HorizontalOptions="Center"/>
-            </VerticalStackLayout>
-        </Border>
+            <Frame BackgroundColor="#1E1E24" BorderColor="#2D2D35" Padding="20" CornerRadius="12">
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="ℹ️" FontSize="44" HorizontalOptions="Center"/>
+                    <Label Text="Informações do App" 
+                           FontSize="24" 
+                           FontAttributes="Bold" 
+                           TextColor="{StaticResource Primary}" 
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
 
-        <Frame Padding="15" CornerRadius="10">
-            <VerticalStackLayout Spacing="12">
-                <Label Text="Nome do Desenvolvedor:" FontAttributes="Bold" TextColor="Gray"/>
-                <Label Text="Carlos Rogerio Roque" FontSize="18" TextColor="Black"/>
+            <Frame BackgroundColor="#1E1E24" BorderColor="#2D2D35" Padding="20" CornerRadius="12">
+                <VerticalStackLayout Spacing="12">
 
-                <BoxView HeightRequest="1" Color="LightGray" Margin="0,5" />
+                    <Label Text="Nome do Desenvolvedor:" FontAttributes="Bold" TextColor="#888888" FontSize="14"/>
+                    <Label Text="Carlos Rogerio Roque" FontSize="18" TextColor="#FFFFFF" FontAttributes="Bold"/>
 
-                <Label Text="Curso:" FontAttributes="Bold" TextColor="Gray"/>
-                <Label Text="Técnico em Desenvolvimento de Sistemas" FontSize="16" TextColor="Black"/>
+                    <BoxView HeightRequest="1" BackgroundColor="#2D2D35" Margin="0,5" />
 
-                <BoxView HeightRequest="1" Color="LightGray" Margin="0,5" />
+                    <Label Text="Curso:" FontAttributes="Bold" TextColor="#888888" FontSize="14"/>
+                    <Label Text="Técnico em Desenvolvimento de Sistemas" FontSize="16" TextColor="#E0E0E0"/>
 
-                <Label Text="Instituição:" FontAttributes="Bold" TextColor="Gray"/>
-                <Label Text="Etec Fernando Prestes" FontSize="16" TextColor="Black"/>
+                    <BoxView HeightRequest="1" BackgroundColor="#2D2D35" Margin="0,5" />
 
-                <BoxView HeightRequest="1" Color="LightGray" Margin="0,5" />
+                    <Label Text="Instituição:" FontAttributes="Bold" TextColor="#888888" FontSize="14"/>
+                    <Label Text="Etec Fernando Prestes" FontSize="16" TextColor="#E0E0E0"/>
 
-                <Label Text="Ano de Desenvolvimento:" FontAttributes="Bold" TextColor="Gray"/>
-                <Label Text="2026" FontSize="16" TextColor="Black"/>
-            </VerticalStackLayout>
-        </Frame>
+                    <BoxView HeightRequest="1" BackgroundColor="#2D2D35" Margin="0,5" />
 
-        <Button Text="Voltar ao Início" 
-                Clicked="Button_Clicked" 
-                BackgroundColor="{StaticResource Primary}" 
-                TextColor="White"
-                CornerRadius="25"
-                HeightRequest="50"/>
+                    <Label Text="Ano de Desenvolvimento:" FontAttributes="Bold" TextColor="#888888" FontSize="14"/>
+                    <Label Text="2026" FontSize="16" TextColor="{StaticResource Primary}" FontAttributes="Bold"/>
 
-    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Voltar ao Início" 
+                    Clicked="Button_Clicked" 
+                    BackgroundColor="{StaticResource Primary}" 
+                    TextColor="#121212"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="45"
+                    WidthRequest="220"
+                    HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>
